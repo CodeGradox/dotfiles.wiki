@@ -44,3 +44,10 @@ Scripts I've made are written in Fish and are located in `.local/bin`. The folde
 * all_cpu_temp - Prints the CPU temperature of all cores
 * avg_cpu_temp - The average CPU temperature
 * emoji - Shows a list of all emojis using Rofi. Allows you to search and copy emoji to the clipboards
+* lock_and_suspend - Locks the screen and suspends the sesions
+* record - wrapper for wf-recorder, select which part of the screen to record
+* record-rofi - calls `record` through `rofi`
+* restart-udiskie - restart udiskie
+* screengrab - select an area on the desktop and take a screenshot
+* screenshot - take a screenshot of the whole desktop
+* windowgrab - select a window and take a screenshot
