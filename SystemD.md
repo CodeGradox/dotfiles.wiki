@@ -28,3 +28,22 @@ $ systemctl --user enable ssh-agent
 $ systemctl --user start ssh-agent
 ```
 
+## Mount disk
+
+Instead of using `fstab` to mount disks we can use systemd mount.
+
+Create a file in `/etc/systemd/system/multi-user.target.wants/mount-backup.mount`. The filename must match the path of the mounting point of the drive. In this case we want to mount our backup drive on `/mount/backup`. Paste the following into the mount file.
+
+```
+[Unit]
+Description=Mount secondary HDD (backups, media and games)
+
+[Mount]
+What=/dev/disk/by-uuid/<UUID>
+Where=/home/backup
+Type=ext4
+Options=defaults
+
+[Install]
+WantedBy=multi-user.target
+```
