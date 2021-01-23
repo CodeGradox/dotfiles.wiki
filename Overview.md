@@ -36,6 +36,8 @@ GUI applications
 Work related tools
 * git
 * [rbenv](https://github.com/rbenv/rbenv) - version manager for Ruby
+* [delta](https://github.com/dandavison/delta) - a viewer for git and diff output
+* [docker](https://www.docker.com/) - run apps in containers
 
 
 ## Scripts
