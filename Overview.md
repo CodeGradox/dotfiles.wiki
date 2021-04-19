@@ -18,7 +18,8 @@ System requirements
 * [imv](https://github.com/eXeC64/imv) - image viewer
 * [mpv](https://github.com/search?q=mpv) - video player
 * [yay](https://github.com/Jguer/yay) - AUR helper and pacman wrapper
-* [bottom](https://github.com/clementtsang/bottom) - process/system monitor, alternative to htop
+* [bottom](https://github.com/clementtsang/bottom) - process/system monitor, alternative to `htop`
+* [sd](https://github.com/chmln/sd) - an intuitive find & replace CLI, alternative to `sed`
 
 Sway specific tools
 * [wf-recorder](https://github.com/ammen99/wf-recorder) - records the screen
@@ -38,7 +39,6 @@ Work related tools
 * [rbenv](https://github.com/rbenv/rbenv) - version manager for Ruby
 * [delta](https://github.com/dandavison/delta) - a viewer for git and diff output
 * [docker](https://www.docker.com/) - run apps in containers
-
 
 ## Scripts
 Scripts I've made are written in Fish and are located in `.local/bin`. The folder is added to $PATH, making it accessible system wide.
