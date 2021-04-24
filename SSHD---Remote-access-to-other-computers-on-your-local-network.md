@@ -1,5 +1,7 @@
 This is a guide on how to set up sshd on your computer and restrict access to the local network.
 
+## Setup sshd
+
 First, install `openssh`, `iptables` and `ufw`. Instead of using `iptables` to setup the firewall, we use `ufw`. I find `ufw` to be much easier to work with than `iptables`. However we need `iptables` installed for `ufw` to work.
 ```
 $ sudo packman -Syu openssh iptables ufw
@@ -24,6 +26,38 @@ Match Address 192.168.10.*
         PubkeyAuthentication yes
         AllowUsers magnus
 ```
+
+You can test your configuration to check for errors.
+```
+sudo sshd -t
+```
+
+## Setup the firewall
+
+Enable `iptables` and `ufw` through `systemctl`.
+
+```
+$ sudo systemctl enable iptable
+$ sudo systemctl start iptable
+$ sudo systemctl enable ufw
+$ sudo systemctl enable ufw
+```
+
+We can now enable `ufw` and add a new rule to our firewall.
+```
+$ sudo ufw enable
+$ sudo ufw allow from 192.168.10.0/24 to any port 22
+```
+
+## Connect to the machine
+
+Before you can connect, you will need to [create an ssh-key](https://docs.github.com/en/github-ae@latest/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) on your other machine. Then copy over the public key and paste it in `~/.ssh/authorized_keys` on your machine which runs the ssh server. We can now attempt to connect to our first machine over ssh.
+
+```
+$ ssh magnus@192.168.10.110 -p 1234
+```
+
+We need to specify the port since changed the default SSH port in the sshd config.
 
 ---
 
