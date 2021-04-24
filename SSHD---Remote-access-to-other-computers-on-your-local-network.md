@@ -4,7 +4,7 @@ This is a guide on how to set up sshd on your computer and restrict access to th
 
 First, install `openssh`, `iptables` and `ufw`. Instead of using `iptables` to setup the firewall, we use `ufw`. I find `ufw` to be much easier to work with than `iptables`. However we need `iptables` installed for `ufw` to work.
 ```
-$ sudo packman -Syu openssh iptables ufw
+$ sudo pacman -Syu openssh iptables ufw
 ```
 
 Next we to set a few options in our `/etc/ssh/sshd_config`.
