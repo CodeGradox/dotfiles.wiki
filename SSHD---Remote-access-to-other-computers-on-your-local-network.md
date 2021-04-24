@@ -29,7 +29,7 @@ Match Address 192.168.10.*
 
 You can test your configuration to check for errors.
 ```
-sudo sshd -t
+$ sudo sshd -t
 ```
 
 ## Setup the firewall
