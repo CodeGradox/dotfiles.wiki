@@ -1,4 +1,4 @@
-# Dotfiles
+# An overview over which programs and tools I use
 
 System requirements
 * Linux
