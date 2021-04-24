@@ -54,10 +54,24 @@ $ sudo ufw allow from 192.168.10.0/24 to any port 22
 Before you can connect, you will need to [create an ssh-key](https://docs.github.com/en/github-ae@latest/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) on your other machine. Then copy over the public key and paste it in `~/.ssh/authorized_keys` on your machine which runs the ssh server. We can now attempt to connect to our first machine over ssh.
 
 ```
-$ ssh magnus@192.168.10.110 -p 1234
+$ magnus@macbook > ssh magnus@192.168.10.110 -p 1234
+$ magnus@ghost-s1 >
 ```
 
 We need to specify the port since changed the default SSH port in the sshd config.
+
+We don't want to type out the address and port every time we want to use the remote access. We can add a shortcut to our ssh config in `~/.ssh/config`.
+```
+Host ghost-s1
+    HostName 192.168.10.110
+    User magnus
+    Port 1234
+```
+
+We can now use our shortcut in the terminal.
+```
+$ ssh ghost-s1
+```
 
 ---
 
