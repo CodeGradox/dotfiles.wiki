@@ -15,3 +15,7 @@ On Windows this feature is disabled by default.
 Add the `acpiphp.disable=1` kernel parameter. This will disable ACPI hot-plugging. Note that this does not disable hot-plugging on your machine.
 
 [Source](https://askubuntu.com/questions/981657/cannot-suspend-with-nvme-m-2-ssd)
+
+## Reinstalling the device
+
+I once read that taking out the nvme drive out of the motherboard and inserting it back in again could fix the issue. I tried it myself and it worked. Maybe where was an issue with the connection between the nvme and the motherboard, and by reinstalling it fixes the issue?
