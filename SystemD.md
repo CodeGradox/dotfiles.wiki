@@ -1,4 +1,8 @@
 ## ssh-agent
+This service will automatically start an SSH agent when you boot up your computer. It will remember the SSH password you write when interacting with git.
+
+**Note**: this service is not required if you are running a desktop environment such as Gnome with the Gnome Keyring service.
+
 Place the following code in `~/.config/systemd/user/ssh-agent.service`.
 ```
 # Starts the ssh-agent.
